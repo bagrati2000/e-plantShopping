@@ -20,4 +20,4 @@ Paradise Nursery is an online shopping application for houseplants, built as the
 
 ## Live Demo
 
-Coming soon
+https://bagrati2000.github.io/e-plantShopping/
